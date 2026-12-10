@@ -3,7 +3,7 @@
  "package": "blurhash",
  "version": "1.0.0",
  "title": "مكتبة blurhash للغة APL",
- "description": "مكتبة blurhash للغة APL. كلمات عربية للغة APL تلف حزمة blurhash.",
+ "description": "ترميز الصور ببصمة blurhash وفكّها بأسماء عربية: ترميز base83 والتحويل.",
  "entry": "blurhash_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
